@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Entrenamientos & Planes store</title>
+  <meta name="description" content="Tienda de servicios de entrenamiento RESET: planes 90 días, 8 semanas, postbariátrico y dúo. Responsive con CSS Grid + Flexbox." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <!-- NAVEGADOR -->
+    <header>
+      <nav class="nav" aria-label="Principal">
+        <a class="brand" href="#" aria-label="Inicio RESET">
+          <span class="brand__logo" aria-hidden="true">R</span>
+          <span class="brand__name">RESET Fit Store</span>
+        </a>
+
+        <!-- Acciones (ocultas en mobile, visibles en >=576px) -->
+        <div class="nav__actions" role="group" aria-label="Acciones">
+          <a class="nav__btn" href="#planes">Planes</a>
+          <a class="nav__btn" href="#objetivos">Objetivos</a>
+          <a class="nav__btn" href="#contacto">Contacto</a>
+          <a class="nav__cta" href="https://wa.me/56959052436" target="_blank" rel="noopener">Agendar por WhatsApp</a>
+        </div>
+
+        <!-- Ícono hamburguesa (visible solo en mobile,sin JS) -->
+
+        <button class="hamburger" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <!-- FILTROS SI N ACCION -->
+
+    <aside class="filters" aria-label="Filtros de búsqueda y objetivos" id="objetivos">
+      <span class="filters__title">Filtrar por objetivo</span>
+      <div class="filters__group" role="group" aria-label="Objetivos">
+        <button class="chip is-active" type="button">Pérdida de grasa</button>
+        <button class="chip" type="button">Ganar músculo</button>
+        <button class="chip" type="button">Postbariátrico</button>
+        <button class="chip" type="button">Suplementos</button>
+        <button class="chip" type="button">IA coach</button>
+        <button class="chip" type="button">Retos</button>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+
+    <main id="planes">
+
+      <!-- TOOLBAR -->
+
+      <div class="toolbar" aria-label="Herramientas de catálogo">
+        <div class="toolbar__group">
+          <label class="toolbar__label" for="f-precio">Precio</label>
+          <select id="f-precio" class="toolbar__select" aria-label="Filtrar por precio">
+            <option value="todos">Todos</option>
+            <option value="bajo">Menor precio</option>
+            <option value="alto">Mayor precio</option>
+          </select>
+        </div>
+
+        <div class="toolbar__group">
+          <label class="toolbar__label" for="o-criterio">Ordenar por:</label>
+          <select id="o-criterio" class="toolbar__select" aria-label="Ordenar productos">
+            <option value="precio-asc">Precio (asc)</option>
+            <option value="precio-desc">Precio (desc)</option>
+            <option value="nombre">Nombre</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- /TOOLBAR -->
+
+      <!-- GRILLA DE PRODUCTOS (4 TARJETAS) -->
+
+      <section class="products" aria-label="Listado de planes de entrenamiento">
+
+        <!-- CARD 1 -->
+        <article class="card">
+          <div class="card__media">
+            <img src="./assets/img/Body 90 dias.png" alt="Programa Body Reset 90D">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Body Reset 90D</h3>
+            <p class="card__meta">Fuerza + HIIT estratégico + seguimiento 1:1 semanal. Enfoque en déficit calórico, control del estrés y sueño.</p>
+            <span class="badge">App + Soporte 1:1</span>
+          </div>
+          <div class="card__footer">
+            <span class="price">$650.000 CLP</span>
+            <a class="btn" href="https://wa.me/56959052436?text=Hola%20Ignacio!%20Quiero%20el%20Body%20Reset%2090D" target="_blank" rel="noopener">
+              Agendar
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="card">
+          <div class="card__media">
+            <img src="./assets/img/Body 8S.jpg" alt="Plan Reset 8 Semanas">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Reset 8S</h3>
+            <p class="card__meta">Planificación de fuerza enfocada + seguimiento. Ideal para retomar el hábito y mejorar técnica.</p>
+            <span class="badge">Nivel Intermedio</span>
+          </div>
+          <div class="card__footer">
+            <span class="price">$120.000 CLP</span>
+            <a class="btn" href="https://wa.me/56959052436?text=Hola%20Ignacio!%20Estoy%20interesad@%20en%20el%20Reset%208S" target="_blank" rel="noopener">
+              Agendar
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="card">
+          <div class="card__media">
+            <img src="./assets/img/Plan Duo.png" alt="Plan Dúo Fin de Año">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Plan Dúo Fin de Año</h3>
+            <p class="card__meta">Entrenamiento personalizado para 2 personas. 12 clases/mes c/u. Ideal para motivarse en pareja.</p>
+            <span class="badge">Ahorro $40.000</span>
+          </div>
+          <div class="card__footer">
+            <span class="price">$350.000 CLP</span>
+            <a class="btn" href="https://wa.me/56959052436?text=Hola%20Ignacio!%20Quiero%20el%20Plan%20D%C3%BAo%20Fin%20de%20A%C3%B1o" target="_blank" rel="noopener">
+              Agendar
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- CARD 4 -->
+        <article class="card">
+          <div class="card__media">
+            <img src="./assets/img/Bariatricos.png" alt="Plan Postbariátrico Premium">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Postbariátrico Premium</h3>
+            <p class="card__meta">Programa clínico-específico con corrección técnica por video, ajustes semanales y plan de contingencia.</p>
+            <span class="badge">Kinesiólogo Experto</span>
+          </div>
+          <div class="card__footer">
+            <span class="price">Plan personalizado</span>
+            <a class="btn" href="https://wa.me/56959052436?text=Hola%20Ignacio!%20Quiero%20informaci%C3%B3n%20del%20plan%20postbari%C3%A1trico" target="_blank" rel="noopener">
+              Consultar
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+ <!-- CARD 5 -->
+        <article class="card">
+          <div class="card__media">
+            <img src="./assets/img/IA.png" alt="Programa IA Entrenador">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Programa IA Entrenador</h3>
+            <p class="card__meta">Entrenamiento personalizado para 2 personas. 12 clases/mes c/u. Ideal para motivarse en pareja.</p>
+            <span class="badge">Ahorro $30.000</span>
+          </div>
+          <div class="card__footer">
+            <span class="price">$20.000 CLP</span>
+            <a class="btn" href="https://wa.me/56959052436?text=Hola%20Ignacio!%20Quiero%20el%20Plan%20D%C3%BAo%20Fin%20de%20A%C3%B1o" target="_blank" rel="noopener">
+              Agendar
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+         <!-- CARD 6 -->
+        <article class="card">
+          <div class="card__media">
+            <img src="./assets/img/suplementos.png" alt="suplementos">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">suplementos</h3>
+            <p class="card__meta">Los mejores suplementos para cumplir con tus objetvos.</p>
+            <span class="badge">Asesoria gratutia</span>
+          </div>
+          <div class="card__footer">
+            <span class="price">Gratis</span>
+            <a class="btn" href="https://wa.me/56959052436?text=Hola%20Ignacio!%20Quiero%20el%20Plan%20D%C3%BAo%20Fin%20de%20A%C3%B1o" target="_blank" rel="noopener">
+              Agendar
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </article>
+</section>
+
+      <!-- PAGINACIÓN -->
+      <nav class="pagination" aria-label="Paginación">
+        <button class="page-btn" aria-label="Página anterior">«</button>
+        <button class="page-btn is-active" aria-current="page">1</button>
+        <button class="page-btn">2</button>
+        <button class="page-btn">3</button>
+        <button class="page-btn" aria-label="Página siguiente">»</button>
+      </nav>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contacto" class="footer">
+      <span>© 2025 RESET Lab Creado por Ignacio Rojas — Kinesiólogo & Coach deportivo</span>
+    </footer>
+  </div>
+</body>
+</html>
